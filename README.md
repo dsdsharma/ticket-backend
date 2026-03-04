@@ -2,6 +2,8 @@
 
 Node/Express API with MongoDB and JWT auth. Handles auth, users, and tickets.
 
+**Frontend (React):** [ticket-frontend](https://github.com/dsdsharma/ticket-frontend)
+
 ## Setup
 
 1. Install dependencies:
